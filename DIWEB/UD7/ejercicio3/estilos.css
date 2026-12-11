@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* ID del encabezado */
+#encabezado-principal {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mensaje de oferta */
+.banner-oferta {
+    background-color: #ffeb3b;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* Contenedor de tarjetas */
+.catalogo {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Clase común para las tarjetas */
+.tarjeta {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 250px;
+}
+
+/* Clase modificadora de la tarjeta destacada */
+.tarjeta-destacada {
+    border: 2px solid #007bff;
+    background-color: #e9f3ff;
+}
+
+.etiqueta {
+    background-color: #007bff;
+    color: white;
+    font-size: 12px;
+    padding: 3px 8px;
+}
+
+.precio {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* Clase común para los botones */
+.btn-comprar {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+/* Clase modificadora del botón sin stock */
+.btn-agotado {
+    background-color: #999;
+    cursor: default;
+}

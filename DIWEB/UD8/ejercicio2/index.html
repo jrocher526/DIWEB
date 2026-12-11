@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorio del Modelo de Cajas</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header>
+    <h1>Laboratorio del Modelo de Cajas</h1>
+    <p>Comparativa entre content-box y border-box</p>
+  </header>
+
+  <!-- 6. Contenedor principal centrado -->
+  <main class="contenedor">
+
+    <!-- 1. Tres tarjetas con contenido diferente -->
+    <article class="tarjeta caja-content">
+      <h2>Tarjeta 1: content-box</h2>
+      <p>
+        Esta tarjeta tiene un ancho de <strong>300px</strong>, un relleno de <strong>25px</strong> 
+        y un borde de <strong>5px</strong>. Al usar <code>content-box</code>, el tamaño real 
+        que ocupa en pantalla es mayor (360px en total).
+      </p>
+    </article>
+
+    <article class="tarjeta caja-border">
+      <h2>Tarjeta 2: border-box</h2>
+      <p>
+        Tiene exactamente las mismas medidas (<strong>300px</strong> de ancho, <strong>25px</strong> 
+        de relleno y <strong>5px</strong> de borde), pero al usar <code>border-box</code>, el navegador 
+        incluye el borde y el relleno dentro de esos 300px.
+      </p>
+    </article>
+
+    <article class="tarjeta caja-border">
+      <h2>Tarjeta 3: Tarjeta equilibrada</h2>
+      <p>
+        Gracias a <code>border-box</code> es mucho más fácil controlar el diseño sin que las cajas 
+        se hagan más grandes de lo esperado al añadir espacio interior o bordes.
+      </p>
+      <ul>
+        <li>Ancho fijo controlado</li>
+        <li>Márgenes externos uniformes</li>
+        <li>Esquinas redondeadas</li>
+      </ul>
+    </article>
+
+  </main>
+
+</body>
+</html>

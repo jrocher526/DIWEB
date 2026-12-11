@@ -1,0 +1,46 @@
+<div id="principal">
+    <p class="mensaje destacado">
+        Hola, DAW
+    </p>
+</div>
+
+p {
+    color: blue;
+}
+
+.mensaje {
+    color: green;
+}
+
+p.destacado {
+    color: orange;
+}
+
+#principal p {
+    color: red;
+}
+
+.mensaje.destacado {
+    color: purple;
+}
+
+/*
+Responde:
+¿Qué color tendrá el texto?
+    El texto será rojo, porque el selector #principal p tiene mayor especificidad. 
+
+¿Qué selector tiene mayor especificidad?
+    El selector #principal p, porque contiene un ID y un selector de elemento.
+
+¿Qué ocurriría si eliminamos el selector #principal p?
+    El texto sería morado, porque el selector .mensaje.destacado tiene mayor especificidad que los demás.
+
+¿Qué sucedería si añadimos otra regla .mensaje.destacado al final?
+    Si la nueva regla tiene la misma especificidad, se aplicaría la última regla escrita, siempre que ambas tengan la misma propiedad y no haya otras prioridades.
+
+
+¿Qué buenas prácticas aplicarías para evitar este tipo de conflictos?
+    Utilizar nombres de clases claros, evitar abusar de los ID en CSS, mantener un orden en las reglas y evitar selectores demasiado específicos.
+
+
+*/

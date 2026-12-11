@@ -1,0 +1,92 @@
+:root {
+    --color-principal: #263746;
+    --color-secundario: #fca311;
+    --color-fondo: #f2f2f2;
+    --espaciado: 20px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--color-fondo);
+    margin: 0;
+    color: #333;
+}
+
+header {
+    background-color: var(--color-principal);
+    color: white;
+    padding: var(espaciado);
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.servicios {
+    background-color: white;
+    padding: 20px;
+}
+
+.tarjeta {
+    display: inline-block;
+    width: 30%;
+    padding: 20px;
+    border: 1px solid #ccc;
+    margin: 10px;
+    vertical-align: top;
+}
+
+.tarjeta {
+    box-sizing: content-box;
+}
+
+.precio {
+    display: block;
+    color: var(--color-secundario);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.contacto {
+    background-color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: var(--color-secundario);
+}
+
+footer {
+    background-color: var(--color-principal);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.precio {
+    color: green;
+}

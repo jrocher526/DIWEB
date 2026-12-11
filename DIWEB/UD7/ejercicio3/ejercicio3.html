@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online - Actividad 3</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Requisito: Un ID para identificar el encabezado -->
+    <header id="encabezado-principal">
+        <h1>TechStore</h1>
+        <p>Tu tienda de hardware y periféricos</p>
+    </header>
+
+    <!-- Requisito: Un mensaje de oferta especial -->
+    <div class="banner-oferta">
+        ¡Envío gratuito en pedidos superiores a 50€ durante todo el fin de semana!
+    </div>
+
+    <main class="catalogo">
+        <!-- Tarjeta 1: Clase común -->
+        <article class="tarjeta">
+            <h2>Teclado Mecánico RGB</h2>
+            <p class="descripcion">Switches táctiles de respuesta rápida y retroiluminación personalizable.</p>
+            <span class="precio">89,99 €</span>
+            <!-- Requisito: Clase para los botones -->
+            <button class="btn-comprar">Añadir al carrito</button>
+        </article>
+
+        <!-- Tarjeta 2: Clase común + clase modificadora (cumple también el requisito de al menos dos clases) -->
+        <article class="tarjeta tarjeta-destacada">
+            <span class="etiqueta">Top Ventas</span>
+            <h2>Ratón Gaming Inalámbrico</h2>
+            <p class="descripcion">Sensor óptico de 25.000 DPI y batería de hasta 70 horas de duración.</p>
+            <span class="precio">59,95 €</span>
+            <button class="btn-comprar">Añadir al carrito</button>
+        </article>
+
+        <!-- Tarjeta 3: Clase común -->
+        <article class="tarjeta">
+            <h2>Auriculares 7.1 Surround</h2>
+            <p class="descripcion">Sonido envolvente con micrófono con cancelación de ruido integrada.</p>
+            <span class="precio">74,50 €</span>
+            <!-- Ejemplo adicional de un elemento con dos clases -->
+            <button class="btn-comprar btn-agotado">Sin stock</button>
+        </article>
+    </main>
+
+</body>
+</html>

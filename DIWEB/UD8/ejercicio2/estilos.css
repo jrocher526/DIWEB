@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* 6. Centrar el contenedor principal */
+.contenedor {
+  width: 90%;
+  max-width: 800px;
+  margin: 30px auto; /* 'auto' a izquierda y derecha centra el bloque */
+}
+
+/* Estilos comunes para las tarjetas */
+.tarjeta {
+  background-color: white;
+  
+  /* 2. Establecer dimensiones */
+  width: 300px;
+  min-height: 180px;
+
+  /* 3. Aplicar rellenos y márgenes */
+  padding: 25px;
+  margin: 20px auto; /* Separa las tarjetas arriba/abajo y las centra */
+
+  /* 4. Definir bordes y esquinas redondeadas */
+  border: 5px solid;
+  border-radius: 12px;
+}
+
+.tarjeta h2 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+.tarjeta p, .tarjeta li {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* 5. Comparar content-box y border-box */
+.caja-content {
+  box-sizing: content-box;
+  border-color: #e67e22; /* Borde naranja para diferenciarla */
+}
+
+.caja-border {
+  box-sizing: border-box;
+  border-color: #2ecc71; /* Borde verde para diferenciarla */
+}

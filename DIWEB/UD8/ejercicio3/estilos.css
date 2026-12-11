@@ -1,0 +1,112 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #333333;
+  margin: 0;
+  padding: 40px 20px;
+}
+
+/* Tarjeta principal: usa position: relative para servir de referencia
+   a los elementos hijos con position: absolute */
+.tarjeta-producto {
+  position: relative;
+  width: 320px;
+  margin: 0 auto;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 4. Etiqueta «Oferta» situada en una esquina */
+.etiqueta-oferta {
+  position: absolute;
+  top: 15px;
+  left: -10px; /* Sobresale un poco por el borde izquierdo */
+  z-index: 2;  /* Se muestra por encima de la zona visual */
+  background-color: #e74c3c;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 6px 14px;
+  border-radius: 4px;
+}
+
+/* 1. Zona visual del producto */
+.zona-imagen {
+  position: relative;
+  z-index: 1; /* Capa base inferior */
+  height: 200px;
+  background: linear-gradient(135deg, #2c3e50, #3498db);
+  border-radius: 12px 12px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 70px;
+}
+
+/* 6. Segundo elemento superpuesto sobre la línea entre imagen y texto */
+.etiqueta-descuento {
+  position: absolute;
+  top: 185px; /* Justo en el borde inferior de la imagen (que mide 200px) */
+  right: 20px;
+  z-index: 3; /* Capa superior: queda por encima de la imagen y del fondo blanco */
+  background-color: #f39c12;
+  color: white;
+  font-weight: bold;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+/* Contenido textual */
+.contenido {
+  padding: 25px 20px 20px 20px;
+}
+
+.contenido h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+.contenido p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #666666;
+  margin-bottom: 18px;
+}
+
+/* 3. Precio */
+.precio-fila {
+  margin-bottom: 18px;
+}
+
+.precio {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.precio-anterior {
+  font-size: 15px;
+  color: #999999;
+  text-decoration: line-through;
+  margin-left: 8px;
+}
+
+/* 5. Botón de acción */
+.boton {
+  display: block;
+  text-align: center;
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.boton:hover {
+  background-color: #2980b9;
+}
